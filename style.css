@@ -300,3 +300,82 @@ body {
   pointer-events: none;
   z-index: 999;
 }
+
+/* --- RESPONSIVE MOBILE ADJUSTMENTS --- */
+
+/* For smaller desktops and tablets */
+@media (max-width: 1200px) {
+  .house,
+  .roof {
+    width: 280px; /* Scale down houses */
+  }
+  #neighborhood {
+    gap: 30px;
+  }
+  .main-title {
+    font-size: 3rem;
+  }
+}
+
+/* For Mobile Phones (Portrait) */
+@media (max-width: 768px) {
+  body {
+    overflow-y: auto; /* Allow scrolling on small phones if needed */
+  }
+
+  #game-container {
+    padding-bottom: 0;
+    justify-content: flex-start; /* Stack from top */
+  }
+
+  .main-title {
+    font-size: 2rem;
+    margin: 10px 0;
+    text-align: center;
+  }
+
+  #bubble-zone {
+    flex-wrap: wrap; /* Let bubbles wrap to next line */
+    gap: 15px;
+    margin-bottom: 20px;
+    flex: none; /* Flow naturally */
+    padding: 10px;
+  }
+
+  .bubble {
+    width: 80px; /* Smaller bubbles for fingers */
+    height: 80px;
+    font-size: 2rem;
+    border-width: 4px;
+  }
+
+  #neighborhood {
+    position: relative; /* Remove absolute positioning to stack */
+    height: auto;
+    flex-direction: column; /* Stack houses vertically */
+    align-items: center;
+    gap: 50px;
+    padding: 40px 0;
+    border-top: 10px solid #27ae60;
+  }
+
+  .house,
+  .roof {
+    width: 260px;
+  }
+
+  .house {
+    height: 280px;
+  }
+
+  .window {
+    width: 180px;
+    height: 90px;
+  }
+
+  #congrats-banner {
+    font-size: 2.5rem;
+    bottom: 40%; /* Adjust for mobile view */
+    padding: 0 10px;
+  }
+}
