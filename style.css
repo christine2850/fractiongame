@@ -257,7 +257,7 @@ body {
 /* Updated: Plain Text and Emoji Only */
 #congrats-banner {
   position: fixed;
-  bottom: 800px; /* Adjusted for better visibility on zoom */
+  bottom: 500px; /* Adjusted for better visibility on zoom */
   width: 100%;
   text-align: center;
   font-size: 5rem;
