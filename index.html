@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fraction Family Houses</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="confetti-canvas"></canvas>
+
+    <div id="game-container">
+      <div class="sun">☀️</div>
+      <div class="cloud c1">☁️</div>
+      <div class="cloud c2">☁️</div>
+      <div class="cloud c3">☁️</div>
+      <div class="cloud c4">☁️</div>
+
+      <h1 id="game-title" class="main-title">🏠 Fraction Family Houses 🏠</h1>
+
+      <div id="bubble-zone">
+        <div class="bubble" draggable="true" data-den="4" id="b2">1/4</div>
+        <div class="bubble" draggable="true" data-den="8" id="b4">2/8</div>
+        <div class="bubble" draggable="true" data-den="2" id="b1">1/2</div>
+        <div class="bubble" draggable="true" data-den="8" id="b5">5/8</div>
+        <div class="bubble" draggable="true" data-den="4" id="b3">3/4</div>
+      </div>
+
+      <div id="neighborhood">
+        <div class="house-wrapper" data-family="2">
+          <div class="roof red-roof"></div>
+          <div class="house red-house">
+            <div class="label">Family 2</div>
+            <div class="window"></div>
+            <div class="door"></div>
+          </div>
+        </div>
+
+        <div class="house-wrapper" data-family="4">
+          <div class="roof blue-roof"></div>
+          <div class="house blue-house">
+            <div class="label">Family 4</div>
+            <div class="window"></div>
+            <div class="door"></div>
+          </div>
+        </div>
+
+        <div class="house-wrapper" data-family="8">
+          <div class="roof green-roof"></div>
+          <div class="house green-house">
+            <div class="label">Family 8</div>
+            <div class="window"></div>
+            <div class="door"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="congrats-banner" class="hidden">
+        🌟 Congratulations on being a Fraction Expert! 🌟
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
